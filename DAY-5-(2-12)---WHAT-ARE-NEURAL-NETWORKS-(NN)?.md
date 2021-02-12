@@ -1,0 +1,1 @@
+Use what you learned in the article above (i.e. Neuron, Weights, Bias, Functions, Sigmoid, Softmax, Input vs Output, etc) to develop a NN model using this Kaggle Notebook.
