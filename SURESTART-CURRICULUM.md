@@ -1,0 +1,1 @@
+View each day on the right side for daily objectives, lessons plans, and action items.
